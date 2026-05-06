@@ -1,0 +1,13 @@
+**pycache**/
+*.pyc
+*.pkl
+*.png
+*.jpg
+*.jpeg
+*.csv
+
+.env
+venv/
+.env/
+
+.DS_Store
